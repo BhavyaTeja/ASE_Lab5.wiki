@@ -12,7 +12,7 @@ The Register page is the welcome page where the user has to enter the First Name
 
 The Screenshot of the Register Page:
 
-![](https://github.com/BhavyaTeja/ASE_Lab5/blob/master/Documentation/Screenshots/RegisterPage.jpg)
+![](https://github.com/BhavyaTeja/ASE_Lab5/blob/master/Documentation/Screenshots/Register.jpg)
 
 ![](https://github.com/BhavyaTeja/ASE_Lab5/blob/master/Documentation/Screenshots/RegisterPage1.jpg)
 
